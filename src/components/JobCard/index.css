@@ -1,0 +1,147 @@
+.job-card-link {
+  text-decoration: none;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .job-card-link {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+.job-card-list-item {
+  background-color: #272727;
+  border-radius: 16px;
+  list-style-type: none;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.job-card-header {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .company-logo {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.job-title {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+@media screen and (min-width: 768px) {
+  .job-title {
+    font-size: 20px;
+  }
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.star-icon {
+  color: #fbbf24;
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+}
+
+.job-rating {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 14px;
+  margin: 0;
+}
+
+.job-card-details-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.location-type-container {
+  display: flex;
+  align-items: center;
+}
+
+.icon-text-container {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.location-icon,
+.briefcase-icon {
+  color: #f8fafc;
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
+
+.job-detail-text {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 12px;
+  margin: 0;
+}
+
+.package-text {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .package-text {
+    font-size: 16px;
+  }
+}
+
+.job-card-separator {
+  border: 1px solid #475569;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.description-heading {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.job-description {
+  color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 0;
+}
