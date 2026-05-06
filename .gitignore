@@ -24,3 +24,9 @@ yarn-error.log*
 .eslintcache
 .vscode/
 .results
+
+node_modules
+.env
+build
+dist
+.DS_Store
